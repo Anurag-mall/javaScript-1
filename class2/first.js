@@ -1,4 +1,4 @@
-//Artimetic operator  
+// Artimetic operator  
 // let a =5;
 // let b =2;
 
@@ -11,7 +11,7 @@
 
 // console.log("a**b = ",a**b);
 
-//unary Operator
+// unary Operator
 
 // let a = 5;
 // let b = 2;
@@ -19,20 +19,20 @@
 
 // console.log(a--);
 
-//Assigment operator
+// Assigment operator
 // let a = 5;
 // let b = 2;
 
 // a**=4; //a=a**4
 // console.log("a = ",a);
 
-//comaprison Operators
+// comaprison Operators
 // let a = 5;//number
 // let b = "5";//string --> number
 // console.log("a == b",a !== b);
 
 
-//comaprison Operators
+// comaprison Operators
 // let a = 5;
 // let b = 5;
 // console.log("5 <= 5",a <= b);
@@ -42,7 +42,7 @@
 // let b = 5;
 // console.log("!(6<5) = ",!(a<b) );//true;
 
-//conditional Statements
+// conditional Statements
 
 // let age = 25;
 
@@ -76,7 +76,7 @@
 //     console.log("not vote");
 // }
 
-// 
+
 
 // let age = 50;
 
@@ -90,7 +90,7 @@
 //     console.log("middle");  
 // }
 
-//conditional statement
+// conditional statement
 
 // let mode ="dark";
 // let color;
